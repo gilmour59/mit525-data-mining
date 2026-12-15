@@ -69,3 +69,21 @@ ax.set(xticks=positions, xticklabels=[f"{rule}\n(n={n})" for rule, n in
        ylabel="Later-period ARI", xlabel="Coverage rule (matched municipalities)")
 ax.grid(axis="y", alpha=.22)
 save(fig, "fig3_temporal_coverage_sensitivity")
+
+seasonal_path = args.evidence / "seasonal_only_comparison.csv"
+if seasonal_path.is_file():
+    seasonal = pd.read_csv(seasonal_path).set_index(["method", "k"])
+    methods = ["K-means", "Ward", "Average"]
+    values = seasonal.loc[[(method, 2) for method in methods]]
+    assert values.matched_n.nunique() == 1
+    fig, ax = plt.subplots(figsize=(3.5, 1.5), layout="constrained")
+    y = np.arange(3)
+    ax.barh(y - .17, values.bootstrap_median_ari, .30, color=blue, label="Bootstrap")
+    ax.barh(y + .17, values.later_ari, .30, color=teal, hatch="//", label="2024–2025")
+    ax.axvline(.70, color="#333333", linestyle=":", linewidth=1)
+    ax.axvline(0, color="#555555", linewidth=.7)
+    ax.set(yticks=y, yticklabels=methods, xlim=(-.08, .77), xticks=[0, .2, .4, .7],
+           xlabel="Adjusted Rand index")
+    ax.invert_yaxis()
+    ax.legend(loc="upper center", bbox_to_anchor=(.5, 1.24), ncols=2, frameon=False, fontsize=7)
+    save(fig, "fig4_seasonal_only_comparison")
