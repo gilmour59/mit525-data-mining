@@ -5,7 +5,7 @@
 | F01 | Both | Record final requirements and IEEE A4 template rules | Done | [Project rules](../RULES.md) |
 | F02 | Rice | Freeze seasonal features and validation rules | Done | Protocol documented in coursework materials |
 | F03 | HVC | Measure comparable coverage and select feasible mining task | Done | Coverage and comparability screen completed. Reporting analysis selected. |
-| F04 | Both | Implement baseline and candidate methods | Done | Both studies ran baseline and candidate methods. Vivien’s final analysis script is in the coursework package. |
+| F04 | Both | Implement baseline and candidate methods | Done | Both studies ran baseline and candidate methods. Vivien’s [final analysis script](vivien/analyze_hvc.py) and [run instructions](vivien/README.md), including dependencies, are published. |
 | F05 | Both | Evaluate results and prepare stakeholder output | Done | Evaluation, figures, and stakeholder briefs are in both coursework packages. |
 | F06 | Both | Draft and check IEEE A4 manuscripts | Review | Both A4 PDFs have four main-text pages. Vivien’s author affiliation is pending. |
 | F07 | Both | Assemble December 18 submission | Review | Both packages are assembled. Confirm the required delivery format before upload. |
