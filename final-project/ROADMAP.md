@@ -14,3 +14,7 @@ Use the midterm 2016–2023 development and 2024–2025 temporal check. Compare 
 ### Rice submission review
 
 The [rice workflow](gilmour/README.md) implements the midterm comparison and coverage checks. The manuscript, evaluation outputs, stakeholder report, and demo guide are in the coursework workspace. Confirm the instructor’s submission instructions.
+
+## High-value crops submission review
+
+Coverage and comparability screening led to the midterm’s reporting-analysis fallback. The coursework package includes the decision-tree comparison, IEEE A4 draft, figures, and stakeholder brief. Confirm the author affiliation before submission. The public manuscript reference is [here](documents/vivien-high-value-crops/IEEE_MANUSCRIPT_DRAFT.md).
