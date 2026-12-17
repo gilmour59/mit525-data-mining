@@ -1,4 +1,4 @@
-# Municipality Rice Production Patterns in Western Visayas
+# Coverage-Aware Clustering and Temporal Stability of Municipal Rice Production Profiles in Western Visayas
 
 Gilmour B. Almalbis
 
