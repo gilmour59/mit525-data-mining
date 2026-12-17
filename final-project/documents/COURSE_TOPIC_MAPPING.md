@@ -1,0 +1,17 @@
+# MIT 525 course topics in the two final papers
+
+| Lecture topic | Gilmour: rice production patterns | Vivien: high-value crop reporting |
+|---|---|---|
+| Advanced Data Mining Foundations and KDD | Used CRISP-DM to organize knowledge discovery. Defined municipality clustering as the mining task and compared similarity in standardized feature space. | Used CRISP-DM to organize the audit, feasibility screen, and reporting analysis. Defined the supervised outcome as whether a numeric entry was recorded. |
+| Data Preprocessing, Feature Engineering and Data Warehousing | Joined planting and harvest data, excluded totals, and retained missing values. Derived scale and half-year contrast features, then standardized them using development data. | Reshaped workbooks to a long table, screened duplicate crop keys, and matched candidate crop and place labels. Kept blanks, dashes, text, and numeric zeros distinct. One-hot encoded province for the tree. |
+| Frequent Pattern and Association Rule Mining | No frequent itemset or association rules were fitted. | No frequent itemset or association rules were fitted. |
+| Advanced Pattern and Sequential Data Mining | Compared seasonal contrast features across years. No formal sequence mining was performed. | Compared monthly reporting patterns across years. No formal sequence mining was performed. |
+| Supervised Learning and Predictive Modeling | No supervised classifier was fitted. | Compared a shallow Gini decision tree with a province reporting-rate baseline and a smoothed province-month model. Evaluated probability predictions with the Brier score and paired place-level bootstrap intervals. |
+| Advanced Clustering and Outlier Detection | Fitted K-means and agglomerative hierarchical clustering with Ward and average linkage. Used production quartiles as the baseline. Assessed separation and stability with silhouette and adjusted Rand index. Used a separate rule to flag unusual planted-area records for review. | Screened whether a common crop portfolio could support clustering. Coverage and comparability checks did not pass, so K-means and hierarchical clustering were not fitted. |
+| Time-Series Data Mining and Forecasting | Built half-year features, resampled whole development years, and tested assignments on later years. No crop-output forecast was fitted. | Profiled calendar-month reporting, trained on 2024, and evaluated on 2025. Month was a predictor of numeric reporting. No crop-output forecast was fitted. |
+| Text Mining, NLP and Topic Modeling | No text-mining model was fitted. | Standardized labels as data cleaning. No text-mining or topic model was fitted. |
+| Graph Mining and Social Network Analysis | No graph model was fitted. | No graph model was fitted. |
+| Neural Networks and Deep Learning for Data Mining | No neural network was fitted. | No neural network was fitted. |
+| Data Mining Research, Explainability and Model Deployment | Compared models with explicit criteria, interpreted cluster profiles and their limitations, and prepared a stakeholder report for source review. | Interpreted tree splits, reported uncertainty in model differences, and prepared a stakeholder brief for source verification. |
+
+The rice paper's main technique is **unsupervised clustering**. The high-value crops paper's main fitted technique is a **supervised decision tree**, compared with two reporting-rate models. Both papers use temporal evaluation and reproducible Python analysis. Their stakeholder reports support human review.
