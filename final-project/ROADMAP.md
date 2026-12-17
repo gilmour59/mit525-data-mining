@@ -17,4 +17,4 @@ The [rice workflow](gilmour/README.md) implements the midterm comparison and cov
 
 ## High-value crops submission review
 
-Coverage and comparability screening led to the midterm’s reporting-analysis fallback. The coursework package includes the decision-tree comparison, IEEE A4 draft, figures, and stakeholder brief. Confirm the author affiliation before submission. The public manuscript reference is [here](documents/vivien-high-value-crops/IEEE_MANUSCRIPT_DRAFT.md).
+Coverage and comparability screening led to the midterm’s reporting-analysis fallback. The coursework package includes the decision-tree comparison, IEEE A4 draft, figures, and stakeholder brief. The [final analysis script](vivien/analyze_hvc.py), [run instructions](vivien/README.md), and [dependencies](vivien/requirements.txt) are published. Confirm Vivien’s author affiliation before submission. The public manuscript reference is [here](documents/vivien-high-value-crops/IEEE_MANUSCRIPT_DRAFT.md).
