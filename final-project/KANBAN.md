@@ -4,12 +4,12 @@
 |---|---|---|---|---|
 | F01 | Both | Record final requirements and IEEE A4 template rules | Done | [Project rules](../RULES.md) |
 | F02 | Rice | Freeze seasonal features and validation rules | Done | Protocol documented in coursework materials |
-| F03 | HVC | Measure comparable coverage and select feasible mining task | To do | Eligibility counts and written scope decision |
-| F04 | Both | Implement baseline and candidate methods | To do | Executable workflow and run instructions per study |
-| F05 | Both | Evaluate results and prepare stakeholder output | To do | Aggregate metrics, figures, limitations, and actionable report or visualization |
-| F06 | Both | Draft and check IEEE A4 manuscripts | To do | Two formatted manuscripts with actual results and numbered references |
-| F07 | Both | Assemble December 18 submission | To do | Manuscripts, implementation artifacts, data-access documentation, evidence, and stakeholder outputs |
-| F08 | Both | Confirm revised presentation or demo schedule | To do | Instructor's updated instructions |
+| F03 | HVC | Measure comparable coverage and select feasible mining task | Done | Coverage and comparability screen completed. Reporting analysis selected. |
+| F04 | Both | Implement baseline and candidate methods | Done | Both studies ran baseline and candidate methods. Vivien’s final analysis script is in the coursework package. |
+| F05 | Both | Evaluate results and prepare stakeholder output | Done | Evaluation, figures, and stakeholder briefs are in both coursework packages. |
+| F06 | Both | Draft and check IEEE A4 manuscripts | Review | Both A4 PDFs have four main-text pages. Vivien’s author affiliation is pending. |
+| F07 | Both | Assemble December 18 submission | Review | Both packages are assembled. Confirm the required delivery format before upload. |
+| F08 | Both | Confirm revised presentation or demo schedule | To do | Confirm the revised presentation or demo schedule with the instructor. |
 | RF01 | Rice | Run proposal-aligned analysis and coverage sensitivity | Done | Reproduced in the coursework workspace |
 | RF02 | Rice | Produce stakeholder report and IEEE manuscript | Review | Draft, controlled profiles, and demo guide prepared. Author affiliation confirmed. |
 | RF03 | Rice | Assemble and verify coursework package | Done | Manuscript, reproducibility guide, data-access note, result evidence, stakeholder report, and demo guide assembled |
