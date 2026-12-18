@@ -1,4 +1,4 @@
-"""Compare clustering methods using only the three half-year contrasts."""
+"""Compare clustering methods using only half-year contrasts or only scale features."""
 import argparse
 from pathlib import Path
 
@@ -14,6 +14,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("panel", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--features", choices=("contrast", "scale"), default="contrast")
     args = parser.parse_args()
     data = pd.read_csv(args.panel, dtype={"geocode": str})
     assert len(data) == 12120 and data.geocode.nunique() == 101
@@ -25,13 +26,13 @@ def main():
     later, later_production, *_ = profiles(yearly, [2024, 2025])
     matched = dev.index.intersection(later.index)
     assert len(dev) > 6 and len(matched) > 6
-    contrast = [c for c in dev if c.endswith("_contrast")]
+    fields = [c for c in dev if c.endswith(f"_{args.features}")]
     original_fields = list(dev.columns[:-1])
     primary, _ = train("K-means", 2, StandardScaler().fit_transform(dev[original_fields]),
                        production.loc[dev.index])
-    scaler = StandardScaler().fit(dev[contrast])
-    x = scaler.transform(dev[contrast])
-    holdout = scaler.transform(later.loc[matched, contrast])
+    scaler = StandardScaler().fit(dev[fields])
+    x = scaler.transform(dev[fields])
+    holdout = scaler.transform(later.loc[matched, fields])
     rng = np.random.default_rng(SEED)
     samples = [profiles(yearly, rng.choice(years, len(years)))[:2] for _ in range(100)]
     rows, two_groups = [], {}
@@ -46,7 +47,7 @@ def main():
                 common = dev.index.intersection(boot.index)
                 if len(common) <= k or len(boot) <= k:
                     continue
-                boot_x = StandardScaler().fit_transform(boot[contrast])
+                boot_x = StandardScaler().fit_transform(boot[fields])
                 boot_labels, _ = train(method, k, boot_x, boot_production.loc[boot.index])
                 stability.append(adjusted_rand_score(labels.loc[common],
                     pd.Series(boot_labels, index=boot.index).loc[common]))
@@ -60,7 +61,7 @@ def main():
     comparison = pd.DataFrame(rows)
     for i, row in comparison.iterrows():
         if row.k == 2:
-            comparison.at[i, "ari_vs_seasonal_kmeans_2"] = adjusted_rand_score(
+            comparison.at[i, f"ari_vs_{'seasonal' if args.features == 'contrast' else 'scale'}_kmeans_2"] = adjusted_rand_score(
                 two_groups["K-means"], two_groups[row.method])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     comparison.to_csv(args.output, index=False, float_format="%.6f")

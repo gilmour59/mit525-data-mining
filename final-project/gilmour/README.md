@@ -11,3 +11,5 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python analyze.py /authorized/rice/pane
 ```
 
 The rebuild expects planting and harvest extracts named `planting_YYYY.csv` and `harvest_YYYY.csv` for 2016–2026. Keep all inputs and outputs outside the repository, including aggregate files written by the `--public` argument. Obtain authorization from the data custodian before sharing results.
+
+Run the feature-only comparison with `python seasonal_only.py /authorized/rice/panel/rice_municipality_month_2016_2025.csv /authorized/rice/evidence/scale_only_comparison.csv --features scale`. Omit the flag to run the half-year contrast comparison.
