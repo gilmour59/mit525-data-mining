@@ -13,6 +13,13 @@
 - [Gilmour B. Almalbis — Rice](gilmour-rice/IEEE_MANUSCRIPT_DRAFT.md)
 - [Vivien Nimue O. Quimpo-Almalbis — High-value crops](vivien-high-value-crops/IEEE_MANUSCRIPT_DRAFT.md)
 
-These public Markdown copies omit restricted exhibits and private links. The paginated Word and PDF masters are stored in the coursework workspace.
+The Markdown and matching `IEEE_MANUSCRIPT_DRAFT.docx` files are text-only review copies.
+
+## Figure-complete manuscripts
+
+- **Gilmour B. Almalbis — Rice** · [DOCX](gilmour-rice/Gilmour_Almalbis_MIT525_Rice_Figure_Complete.docx) · [PDF](gilmour-rice/Gilmour_Almalbis_MIT525_Rice_Figure_Complete.pdf)
+- **Vivien Nimue O. Quimpo-Almalbis — High-value crops** · [DOCX](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.docx) · [PDF](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.pdf) Vivien’s institutional affiliation is pending.
+
+Each manuscript includes four embedded figures and the AI acknowledgment. The PDFs use IEEE A4 layout with references starting on page 5.
 
 The midterm references preserve text and tables in Markdown. For manuscript formatting, use a copy of the Word template and preserve its styles, type sizes, and page settings. Controlled originals and datasets stay in the coursework workspace.
