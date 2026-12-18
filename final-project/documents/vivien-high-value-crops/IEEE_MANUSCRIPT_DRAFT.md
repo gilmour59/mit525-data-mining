@@ -106,7 +106,7 @@ The author used OpenAI’s Codex to help draft and revise the manuscript, develo
 
 ## References
 
-[1] P. Chapman et al., CRISP-DM 1.0 Step-by-Step Data Mining Guide, CRISP-DM Consortium, 2000.
+[1] P. Chapman et al., CRISP-DM 1.0 Step-by-Step Data Mining Guide, CRISP-DM Consortium, 2000. [Online]. Available: https://kddlab.com/files/CRISPWP-0800.pdf. Accessed: Oct. 12, 2026.
 
 [2] M. C. LaFevor, “Characterizing agricultural diversity with policy-relevant farm typologies in Mexico,” Agriculture, vol. 12, no. 9, art. 1315, 2022, doi: 10.3390/agriculture12091315.
 
