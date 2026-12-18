@@ -146,16 +146,16 @@ def main():
     ax.legend(loc="upper center", bbox_to_anchor=(.5,1.17), frameon=False, ncols=2)
     save(fig,"fig3_province_reporting")
 
-    comparison = pd.DataFrame(evaluation).set_index("model").loc[["tree", "baseline", "seasonal"]]
-    fig, ax = plt.subplots(figsize=(3.5, 1.48), layout="constrained")
+    comparison = pd.DataFrame(evaluation).set_index("model").loc[["tree", "seasonal"]]
+    fig, ax = plt.subplots(figsize=(3.5, 1.35), layout="constrained")
     y = np.arange(len(comparison))
-    ax.scatter(comparison.brier, y, c=["#11796f", "#174b75", "#52616a"], s=24, zorder=3)
-    for pos, score in enumerate(comparison.brier):
-        ax.annotate(f"{score:.4f}", (score, pos), xytext=(5, 0),
-                    textcoords="offset points", va="center", fontsize=7)
-    ax.set(yticks=y, yticklabels=["Decision tree", "Province baseline", "Month-aware"],
-           xlim=(.244, .269), xticks=[.245, .250, .255, .260, .265],
-           xlabel="2025 Brier score (lower is better)")
+    difference = comparison.difference_vs_baseline
+    ax.axvline(0, color="#52616a", linestyle="--", linewidth=1)
+    ax.errorbar(difference, y, xerr=[difference - comparison.p025, comparison.p975 - difference],
+                fmt="o", color="#174b75", capsize=3, markersize=4)
+    ax.set(yticks=y, yticklabels=["Decision tree", "Month-aware"],
+           xlim=(-.009, .017), xticks=[-.005, 0, .005, .010, .015], ylim=(-.45, 1.45),
+           xlabel="2025 Brier difference vs. province baseline")
     ax.invert_yaxis()
     ax.grid(axis="x", alpha=.23)
     save(fig, "fig4_brier_scores")
