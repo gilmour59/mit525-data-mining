@@ -14,10 +14,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("panel", type=Path)
     parser.add_argument("evidence", type=Path)
+    parser.add_argument("--current-western-visayas", action="store_true", help="Use the five Region VI provinces in both years.")
     args = parser.parse_args()
     out = args.evidence
     out.mkdir(parents=True, exist_ok=True)
     d = pd.read_csv(args.panel, low_memory=False)
+    if args.current_western_visayas:
+        d = d[d.province.isin({"AKLAN", "ANTIQUE", "CAPIZ", "GUIMARAS", "ILOILO"})].copy()
     place = ["province", "municipality_key"]
     slot = ["year", *place, "month_number"]
     key = slot + ["source_crop_column"]
