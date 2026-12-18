@@ -1,4 +1,4 @@
-# High Value Crop Production Profiles in Western Visayas
+# Municipal High-Value Crop Reporting Coverage and Portfolio Clustering Feasibility in Western Visayas
 
 Vivien Nimue O. Quimpo-Almalbis
 
