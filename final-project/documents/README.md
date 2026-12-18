@@ -18,7 +18,7 @@ The Markdown and matching `IEEE_MANUSCRIPT_DRAFT.docx` files are text-only revie
 ## Figure-complete manuscripts
 
 - **Gilmour B. Almalbis — Rice** · [DOCX](gilmour-rice/Gilmour_Almalbis_MIT525_Rice_Figure_Complete.docx) · [PDF](gilmour-rice/Gilmour_Almalbis_MIT525_Rice_Figure_Complete.pdf)
-- **Vivien Nimue O. Quimpo-Almalbis — High-value crops** · [DOCX](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.docx) · [PDF](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.pdf) Vivien’s institutional affiliation is pending.
+- **Vivien Nimue O. Quimpo-Almalbis — High-value crops** · [DOCX](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.docx) · [PDF](vivien-high-value-crops/Vivien_Quimpo-Almalbis_MIT525_HVC_Figure_Complete.pdf)
 
 Each manuscript includes four embedded figures and the AI acknowledgment. The PDFs use IEEE A4 layout with references starting on page 5.
 
