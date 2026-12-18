@@ -106,6 +106,10 @@ Future work should link 2016–2025 records by municipality and crop period. Mat
 
 A reproducible historical analysis found that two-group K-means improved separation over production quartiles and passed the midterm development gates. Its later agreement was weaker, and stricter coverage rules reduced the comparable sample. The practical contribution is a municipality profile and review workflow that displays gaps and traceable source flags. The evidence supports descriptive planning use while further validation is needed for cluster-based decisions.
 
+## Acknowledgment
+
+The author used OpenAI’s Codex to draft and edit portions of the paper and to develop Python code for the clustering comparisons, stability checks, and figures.
+
 ## References
 
 [1] P. Chapman et al., CRISP-DM 1.0 Step-by-Step Data Mining Guide, CRISP-DM Consortium, 2000. [Online]. Available: https://kddlab.com/files/CRISPWP-0800.pdf. Accessed: Oct. 12, 2026.

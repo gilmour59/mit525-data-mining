@@ -100,6 +100,10 @@ A later reporting study should freeze the municipality and crop crosswalk before
 
 The audited crop extract supports reporting profiles and targeted source review. Coverage and unresolved definitions limit cross-year portfolio clustering. The shallow tree scored slightly below the province baseline on Brier error, with an interval spanning zero. The province baseline remains a useful reference for later evaluation. Verified definitions and better coverage are prerequisites for modeling production portfolios.
 
+## Acknowledgment
+
+The author used OpenAI’s Codex to help draft and revise the manuscript, develop the Python analysis scripts, and generate the figures from the analysis outputs.
+
 ## References
 
 [1] P. Chapman et al., CRISP-DM 1.0 Step-by-Step Data Mining Guide, CRISP-DM Consortium, 2000.
